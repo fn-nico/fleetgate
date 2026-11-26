@@ -1,0 +1,25 @@
+[project]
+name = "fleetgate"
+version = "0.1.0"
+description = "Run several coding agents in parallel, each in its own git worktree, behind scope, budget and test gates, with a human approval step and a hash-chained audit log."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Nico Vogel" }]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+fleet = "fleetgate.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
