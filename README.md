@@ -1,6 +1,6 @@
 # fleetgate
 
-[![tests](https://github.com/gh0stsyntax/fleetgate/actions/workflows/tests.yml/badge.svg)](https://github.com/gh0stsyntax/fleetgate/actions/workflows/tests.yml)
+[![tests](https://github.com/fn-nico/fleetgate/actions/workflows/tests.yml/badge.svg)](https://github.com/fn-nico/fleetgate/actions/workflows/tests.yml)
 
 *Several coding agents at once, each in its own git worktree, behind gates – and a human decides what gets merged.*
 
